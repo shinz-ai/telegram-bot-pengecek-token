@@ -1,0 +1,14 @@
+[
+  {
+    "name": "check",
+    "file": "src/commands/check.js"
+  },
+  {
+    "name": "help",
+    "file": "src/commands/help.js"
+  },
+  {
+    "name": "start",
+    "file": "src/commands/start.js"
+  }
+]
